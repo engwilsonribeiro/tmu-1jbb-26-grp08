@@ -1,0 +1,142 @@
+@import url("../../stlye.css");
+
+.voltar-inicio {
+    justify-self: center;
+    color: var(--primary);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.cabecalho-pagina {
+    background: linear-gradient(135deg, #eee5da, #d9e3eb);
+}
+
+.categoria-cavalos .produto-imagem {
+    background-size: cover;
+}
+
+.imagem-quarto {
+    background-image: linear-gradient(0deg, rgba(42, 31, 24, .12), transparent), url("../img/fotosDoSite/quarto de milha.jpg");
+    background-position: center;
+}
+
+.imagem-mangalarga {
+    background-image: linear-gradient(0deg, rgba(42, 31, 24, .12), transparent), url("../img/fotosDoSite/mangalarga marchador.webp");
+    background-position: center;
+}
+
+.imagem-crioulo {
+    background-image: linear-gradient(0deg, rgba(42, 31, 24, .12), transparent), url("../img/fotosDoSite/Crioulo.jpg");
+    background-position: center;
+}
+
+.promocao-dia {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    width: min(90%, 1120px);
+    margin: 35px auto 55px;
+    overflow: hidden;
+    border: 1px solid var(--card-border);
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--card-bg), var(--bg-panel));
+    box-shadow: 0 12px 30px rgba(60, 43, 28, 0.09);
+}
+
+.promocao-imagem {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    align-self: center;
+    object-fit: cover;
+    object-position: center;
+}
+
+.promocao-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: clamp(26px, 5vw, 56px);
+}
+
+.promocao-etiqueta {
+    margin-bottom: 12px;
+    color: #a46f3c;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.promocao-conteudo h2 {
+    margin-bottom: 10px;
+    color: var(--primary);
+    font-size: clamp(28px, 4vw, 38px);
+}
+
+.promocao-conteudo > p {
+    margin-bottom: 18px;
+    color: var(--text-soft);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.promocao-precos {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.promocao-precos del {
+    color: #817366;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.promocao-precos strong {
+    color: var(--primary);
+    font-size: 28px;
+}
+
+.promocao-temporizador {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 22px;
+    color: var(--text-soft);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.promocao-temporizador strong {
+    padding: 8px 12px;
+    border-radius: 6px;
+    background: #2b211b;
+    color: #f5eadb;
+    font-size: 20px;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 2px;
+}
+
+.produto-info h2 {
+    font-size: 22px;
+    margin: 7px 0 10px;
+}
+
+.produto-info .botao {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .voltar-inicio {
+        display: none;
+    }
+
+    .promocao-dia {
+        grid-template-columns: 1fr;
+    }
+
+    .promocao-imagem {
+        height: auto;
+        min-height: 0;
+    }
+}

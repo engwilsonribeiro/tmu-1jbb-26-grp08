@@ -101,11 +101,11 @@
 
       <nav class="menu" aria-label="Navegação principal">
         <a href="#inicio">Início</a>
-        <a href="#cavalos">Cavalos</a>
+        <a href="cavalos.html">Cavalos</a>
         <a href="cabrestos.html">Cabrestos</a>
-        <a href="#lacos">Laços</a>
-        <a href="peiteira.html">Peiteiras</a>
-        <a href="#sela">Sela</a>
+        <a href="lacos.html">Laços</a>
+        <a href="peiteiras.html">Peiteiras</a>
+        <a href="sela.html">Sela</a>
         <a href="#compra">Compra</a>
         <a href="#conta">Criar conta</a>
       </nav>
@@ -129,7 +129,7 @@
                 momento da sua jornada equestre.
               </p>
 
-              <a href="#cavalos" class="botao botao-claro">VER CAVALOS →</a>
+              <a href="cavalos.html" class="botao botao-claro">VER CAVALOS →</a>
             </div>
           </div>
 
@@ -148,7 +148,7 @@
                 dia a dia da equitação.
               </p>
 
-              <a href="#cabrestos" class="botao botao-claro"
+              <a href="cabrestos.html" class="botao botao-claro"
                 >VER ACESSÓRIOS →</a
               >
             </div>
@@ -169,7 +169,7 @@
                 segura e completa.
               </p>
 
-              <a href="#sela" class="botao botao-claro">VER SELEÇÃO →</a>
+              <a href="sela.html" class="botao botao-claro">VER SELEÇÃO →</a>
             </div>
           </div>
 
@@ -199,7 +199,7 @@
           </div>
 
           <div class="categorias">
-            <a href="#cavalos" class="categoria">
+            <a href="cavalos.html" class="categoria">
               <div class="categoria-icone">
                 <img
                   src="./assets/img/fotosDoSite/images.jpeg.cavalo_simbolo.png"
@@ -210,7 +210,7 @@
               <p>Cavalos selecionados</p>
             </a>
 
-            <a href="#cabrestos" class="categoria">
+            <a href="cabrestos.html" class="categoria">
               <div class="categoria-icone">
                 <img
                   src="./assets/img/fotosDoSite/Sem título-1.png"
@@ -221,7 +221,7 @@
               <p>Segurança e conforto</p>
             </a>
 
-            <a href="#lacos" class="categoria">
+            <a href="lacos.html" class="categoria">
               <div class="categoria-icone">
                 <img
                   src="./assets/img/fotosDoSite/corda.jpeg.icone.png"
@@ -232,13 +232,13 @@
               <p>Tradição e qualidade</p>
             </a>
 
-            <a href="#peiteiras" class="categoria">
+            <a href="peiteiras.html" class="categoria">
               <div class="categoria-icone">◇</div>
               <h3>Peiteiras</h3>
               <p>Resistência e estilo</p>
             </a>
 
-            <a href="#sela" class="categoria">
+            <a href="sela.html" class="categoria">
               <div class="categoria-icone">
                 <img
                   src="./assets/img/fotosDoSite/cela.jpeg.icone.png"
@@ -381,6 +381,85 @@
         </section>
       </section>
     </main>
+
+    <section id="compra" class="cta-compra">
+      <div class="cta-conteudo">
+        <span>COMPRA SEGURA</span>
+        <h2>Seu cavalo merece o melhor.</h2>
+        <p>Escolha o produto ideal e finalize sua compra com praticidade.</p>
+        <a href="cabrestos.html" class="botao">VER PRODUTOS</a>
+      </div>
+    </section>
+
+    <section id="conta" class="cta-conta" aria-label="Criar conta">
+      <div class="conta-container">
+        <form class="formulario">
+          <h2>Seus dados</h2>
+
+          <label for="nomeCompleto">Nome completo *</label>
+          <input
+            type="text"
+            id="nomeCompleto"
+            name="nomeCompleto"
+            placeholder="Digite seu nome"
+            autocomplete="name"
+            required
+          />
+
+          <label for="emailConta">E-mail *</label>
+          <input
+            type="email"
+            id="emailConta"
+            name="email"
+            placeholder="Digite seu e-mail"
+            autocomplete="email"
+            required
+          />
+
+          <label for="telefoneConta">Telefone</label>
+          <input
+            type="tel"
+            id="telefoneConta"
+            name="telefone"
+            placeholder="(00) 00000-0000"
+            autocomplete="tel"
+          />
+
+          <label for="senhaConta">Senha *</label>
+          <input
+            type="password"
+            id="senhaConta"
+            name="senha"
+            placeholder="Crie uma senha"
+            autocomplete="new-password"
+            required
+          />
+
+          <label for="confirmarSenha">Confirmar senha *</label>
+          <input
+            type="password"
+            id="confirmarSenha"
+            name="confirmarSenha"
+            placeholder="Digite a senha novamente"
+            autocomplete="new-password"
+            required
+          />
+
+          <div class="checkbox">
+            <input type="checkbox" id="aceiteTermos" name="aceiteTermos" required />
+            <label for="aceiteTermos">Aceito os termos de uso.</label>
+          </div>
+
+          <button type="submit" class="botao">CRIAR CONTA</button>
+        </form>
+
+        <aside class="conta-info">
+          <span>BEM-VINDO À BLACKSTONE</span>
+          <h2>Faça parte da nossa <em>jornada equestre.</em></h2>
+          <p>Tenha acesso aos seus pedidos, favoritos e novidades da Blackstone.</p>
+        </aside>
+      </div>
+    </section>
 
     <footer class="rodape">
       <div class="rodape-conteudo">

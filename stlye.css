@@ -1170,6 +1170,9 @@ body.dark-theme .theme-icon-svg.moon {
 
 .checkbox input {
     width: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
 }
 
 .checkbox label {
@@ -1211,6 +1214,60 @@ body.dark-theme .theme-icon-svg.moon {
     font-family: Arial, Helvetica, sans-serif;
 
     font-size: 14px;
+}
+
+.cta-compra,
+.cta-conta {
+    scroll-margin-top: 120px;
+}
+
+.cta-compra {
+    padding: 65px 5%;
+    background-color: #2b211b;
+    color: #f5eadb;
+}
+
+.cta-compra .cta-conteudo {
+    width: min(100%, 1000px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+.cta-compra span {
+    display: block;
+    margin-bottom: 12px;
+    color: #cba878;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.cta-compra h2 {
+    margin-bottom: 14px;
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+.cta-compra p {
+    margin-bottom: 25px;
+    color: #c6b7a6;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+.cta-compra .botao {
+    background-color: #cba878;
+    color: #2b211b;
+}
+
+.cta-compra .botao:hover {
+    background-color: #e0c394;
+}
+
+.cta-conta {
+    background-color: var(--bg-color);
 }
 
 

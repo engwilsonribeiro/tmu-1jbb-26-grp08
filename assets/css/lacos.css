@@ -1,0 +1,46 @@
+@import url("../../stlye.css");
+
+.voltar-inicio {
+    justify-self: center;
+    color: var(--primary);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.cabecalho-pagina {
+    background: linear-gradient(135deg, #eee5da, #e3d6c3);
+}
+
+.categoria-lacos .produto-imagem {
+    background-color: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.imagem-seda {
+    background-image: url("../img/fotosDoSite/La%C3%A7o%20de%20Seda.jpg");
+}
+
+.imagem-corda {
+    background-image: url("../img/fotosDoSite/La%C3%A7o%20de%20Corda.jpg");
+}
+
+.imagem-competicao {
+    background-image: url("../img/fotosDoSite/La%C3%A7o%20de%20Competi%C3%A7%C3%A3o.jpg");
+}
+
+.produto-info h2 {
+    font-size: 22px;
+    margin: 7px 0 10px;
+}
+
+.produto-info .botao {
+    margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+    .voltar-inicio {
+        display: none;
+    }
+}
